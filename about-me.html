@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мой сайт</title>
+
+  <style>
+    :root {
+      --dark: #172033;
+      --accent: #6c63ff;
+      --light: #f6f7fb;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: var(--dark);
+      background: var(--light);
+    }
+
+    header {
+      background: white;
+      padding: 18px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-weight: 800;
+      font-size: 22px;
+    }
+
+    nav a {
+      color: var(--dark);
+      text-decoration: none;
+      margin-left: 18px;
+    }
+
+    .hero {
+      padding: 90px 8%;
+      background: linear-gradient(120deg, #e8e7ff, #dff7ff);
+    }
+
+    h1 {
+      font-size: clamp(36px, 6vw, 62px);
+      margin: 0 0 15px;
+    }
+
+    .hero p {
+      font-size: 19px;
+      max-width: 600px;
+      line-height: 1.6;
+    }
+
+    button {
+      background: var(--accent);
+      color: white;
+      border: 0;
+      border-radius: 10px;
+      padding: 13px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    main {
+      max-width: 1050px;
+      margin: auto;
+      padding: 55px 8%;
+    }
+
+    h2 {
+      margin-top: 0;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: white;
+      padding: 22px;
+      border-radius: 14px;
+      box-shadow: 0 6px 18px #17203312;
+    }
+
+    footer {
+      text-align: center;
+      padding: 28px;
+      background: var(--dark);
+      color: white;
+    }
+
+    #message {
+      color: #3b357e;
+      font-weight: bold;
+      min-height: 24px;
+    }
+
+    @media (max-width: 560px) {
+      header {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      nav a {
+        margin: 0 8px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="logo">Мой сайт</div>
+
+    <nav>
+      <a href="#about">Обо мне</a>
+      <a href="#projects">Проекты</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Привет! Я изучаю программирование.</h1>
+
+    <p>
+      Это мой первый шаблон сайта. Здесь можно менять текст,
+      цвета, карточки и проверять, как работают HTML, CSS и JavaScript.
+    </p>
+
+    <button id="helloButton">Нажми меня</button>
+    <p id="message"></p>
+  </section>
+
+  <main>
+    <section id="about">
+      <h2>Обо мне</h2>
+      <p>
+        
+        Я увлекаюсь программированием и хочу создавать интересные проекты. В будущем планирую изучать новые языки программирования и технологии.
+      </p>
+    </section>
+
+    <section id="projects">
+      <h2>Мои проекты</h2>
+
+      <div class="cards">
+        <article class="card">
+          <h3>Проект 1</h3>
+          <p>Например, калькулятор на C++.</p>
+        </article>
+
+        <article class="card">
+          <h3>Проект 2</h3>
+          <p>Например, игра «Угадай число».</p>
+        </article>
+
+        <article class="card">
+          <h3>Будущий проект</h3>
+          <p>Здесь появится что-то новое.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>Сделано мной ✨</footer>
+
+  <script>
+    document.getElementById("helloButton").addEventListener("click", () => {
+      document.getElementById("message").textContent =
+        "Ура! JavaScript тоже работает.";
+    });
+  </script>
+</body>
+</html>
