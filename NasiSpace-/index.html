@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cosmic Lab</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:black;
+color:white;
+overflow-x:hidden;
+}
+
+/* 🌌 animated stars */
+.stars, .stars2, .stars3{
+position:fixed;
+width:100%;
+height:100%;
+top:0;
+left:0;
+background-repeat:repeat;
+z-index:-1;
+}
+
+.stars{
+background-image:radial-gradient(2px 2px at 20px 30px, white, transparent);
+background-size:200px 200px;
+animation:moveStars 100s linear infinite;
+opacity:0.5;
+}
+
+.stars2{
+background-image:radial-gradient(1px 1px at 50px 80px, white, transparent);
+background-size:300px 300px;
+animation:moveStars 150s linear infinite;
+opacity:0.3;
+}
+
+.stars3{
+background-image:radial-gradient(1px 1px at 10px 10px, white, transparent);
+background-size:400px 400px;
+animation:moveStars 200s linear infinite;
+opacity:0.2;
+}
+
+@keyframes moveStars{
+from{transform:translateY(0);}
+to{transform:translateY(-1000px);}
+}
+
+/* 🌠 header */
+header{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+h1{
+font-size:3rem;
+text-shadow:0 0 20px #6ea8ff;
+}
+
+p{
+opacity:0.8;
+max-width:600px;
+margin-top:15px;
+}
+
+.btn{
+margin-top:25px;
+padding:12px 25px;
+border:1px solid white;
+border-radius:30px;
+text-decoration:none;
+color:white;
+transition:0.3s;
+}
+
+.btn:hover{
+background:white;
+color:black;
+}
+
+/* 🪐 sections */
+section{
+padding:80px 20px;
+max-width:1000px;
+margin:auto;
+}
+
+.card{
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(10px);
+padding:25px;
+margin-bottom:20px;
+border-radius:15px;
+border:1px solid rgba(255,255,255,0.1);
+}
+
+h2{
+margin-bottom:10px;
+color:#9ecbff;
+}
+
+/* 🚀 footer */
+footer{
+text-align:center;
+padding:40px;
+opacity:0.6;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="stars"></div>
+<div class="stars2"></div>
+<div class="stars3"></div>
+
+<header>
+<h1>🚀 Cosmic Lab</h1>
+
+<p>
+We explore space, data and code to understand the universe.
+A student-built future space-tech project.
+</p>
+
+<a href="#about" class="btn">Explore mission</a>
+</header>
+
+<section id="about">
+
+<div class="card">
+<h2>🌌 About the Project</h2>
+<p>
+Cosmic Lab is a personal student project focused on space, programming and data analysis.
+The goal is to learn how the universe works using technology.
+</p>
+</div>
+
+<div class="card">
+<h2>💻 What I do</h2>
+<p>
+• Python programming<br>
+• Space research<br>
+• Data analysis<br>
+• Building experiments and simulations
+</p>
+</div>
+
+<div class="card">
+<h2>🪐 Current Focus</h2>
+<p>
+Learning how to analyze space data and build small scientific projects using code.
+</p>
+</div>
+
+</section>
+
+<section>
+
+<div class="card">
+<h2>🚀 Future Vision</h2>
+<p>
+To combine programming and astrophysics to build tools that help understand galaxies, stars and exoplanets.
+</p>
+</div>
+
+<div class="card">
+<h2>📡 Contact</h2>
+<p>
+This is a student research portfolio website.
+More updates coming soon.
+</p>
+</div>
+
+</section>
+
+<footer>
+✨ Built by a future space engineer ✨
+</footer>
+
+</body>
+  </html>
